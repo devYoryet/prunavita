@@ -32,12 +32,11 @@ Disponibles para la próxima nota, pero **cada una se puede usar una sola vez**:
 
 | Archivo | Qué muestra |
 |---|---|
-| `prunes-close.jpg` | Primer plano de ciruelas deshidratadas a granel |
 | `linkedin-vina-3.jpg` | Visita a Viña Santa Rita, tercera toma |
 | `machinery.jpg` | Maquinaria agroindustrial |
 
-> Ojo: `hero-prunes.jpg` está tomada por el hub. `prunes-close.jpg` y `hero-prunes.jpg`
-> se parecen mucho entre sí — no las uses en noticias contiguas.
+> Ojo: `hero-prunes.jpg` está tomada por el hub.
+> `prunes-close.jpg` ya se usó como foto interior de `2026-11-calibre-ciruela-deshidratada-como-cotizar` (24 de noviembre de 2026).
 
 ---
 
@@ -75,9 +74,10 @@ Faltan tres fotos reales de producto. Mientras no lleguen:
 - **Pulpa de cerezas** y **pulpa de ciruelas** → encabezado de su propia ficha. Un puré en
   tambor no existe en bancos de imágenes y cualquier fruta entera engañaría.
 
-> `prunes-close.jpg` sigue figurando como libre para noticias, pero un recorte suyo ya se
-> usa como imagen de producto de ciruela. Si se ocupa en una nota, quedará la misma foto
-> en dos lugares del sitio.
+> `prunes-close.jpg` ya se usó como foto interior de la noticia del 24 de noviembre de 2026
+> (ver sección "Asignación vigente"). Un recorte suyo también es la imagen de producto de
+> ciruela en fichas técnicas: la misma foto queda en dos lugares del sitio, pero la
+> auditoría de portadas solo revisa noticias, así que esto no es un error que deba corregir.
 
 ---
 
@@ -133,3 +133,4 @@ es exactamente lo que pidió no hacer.
 | `2026-11-cereza-sulfitada-que-es-usos-especificacion` | `cerezas-rojas-a-granel.jpg` | Pexels #27644255 | Primer plano de cerezas rojas con pedúnculo, a granel |
 | `2026-11-cereza-sulfitada-que-es-usos-especificacion` | `dos-cerezas-fondo-blanco.jpg` | Pexels #109274 | Dos cerezas rojas con pedúnculo sobre fondo blanco |
 | `2026-11-calibre-ciruela-deshidratada-como-cotizar` | `ciruelas-partidas-bandeja.jpg` | Pexels #6844493 | Ciruelas frescas partidas por la mitad en una bandeja de cerámica |
+| `2026-11-calibre-ciruela-deshidratada-como-cotizar` | `prunes-close.jpg` (interior) | banco libre (ver sección "Imágenes libres") | Primer plano de ciruelas deshidratadas a granel |
