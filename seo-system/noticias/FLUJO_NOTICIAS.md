@@ -105,6 +105,38 @@ archivos diferentes — fue exactamente el error reportado en agosto 2026. Alter
 visuales entre notas: campo/huerto → planta y proceso → puerto y logística → laboratorio →
 producto terminado → personas.
 
+---
+
+## D) Control editorial antes de publicar (obligatorio desde diciembre 2026)
+
+El cliente paga por estas noticias. Que una nota posicione no dice que sea correcta: el 18 de
+diciembre de 2026 se contrastaron contra sus fuentes las dos notas de noviembre, escritas por el
+agente programado sin poder abrir los enlaces, y la de cereza sulfitada —en la posición 2 de
+Google— tenía una cifra que la fuente contradecía (48% de azúcar; la patente dice 50–70%), un
+«techo general de 3.000 mg/kg» de la UE que no existe, una norma FDA mal citada con un enlace
+archivado de 2001 y una cifra detrás de un muro de pago que nadie leyó.
+
+Antes de publicar, cada nota pasa esta lista:
+
+1. **Cada cifra se lee en la fuente, no en el resumen de un buscador.** Si la fuente no abre
+   (muro de pago, 403, página vacía), la cifra no se publica.
+2. **La cita dice quién afirma el dato.** Si un medio reproduce a un gremio o a una empresa, se
+   nombra al gremio o a la empresa («según Chileprunes», «según una presentación de Fruteec»).
+3. **Norma vigente, no copia vieja.** Leyes y reglamentos se enlazan en su texto consolidado actual
+   (eCFR, EUR-Lex, BCN), y los estudios llevan su año.
+4. **Separar dato de inferencia.** Lo que concluye Prunavita va en «La mirada de Prunavita» o se
+   marca como lectura propia. El titular no puede afirmar una inferencia.
+5. **Buscar el dato que contradice la tesis.** Si existe, va en la nota. La del 18 de diciembre
+   afirmaba que menos cereza en fresco deja menos materia prima industrial; sus propias fuentes
+   mostraban que en 2025/26 pasó lo contrario.
+6. **Leer las noticias anteriores del mismo tema** completas, para no repetir el consejo ni
+   contradecirlas. Si una nota vieja queda desmentida, se le pone un aviso de actualización.
+7. **Variar el tema.** No más de dos notas seguidas de la misma línea de producto.
+8. **Una nota corregida lo dice** al pie, con la fecha, y actualiza `dateModified`.
+
+Las notas del **agente programado** quedan como «publicadas sin verificar» hasta que una sesión con
+acceso a la web haga los puntos 1 a 3. Eso se anota en el reporte mensual.
+
 ## Calendario editorial tipo (cada mes)
 
 | Semana | Contenido | Responsable inicia |
