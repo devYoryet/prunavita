@@ -134,3 +134,5 @@ es exactamente lo que pidió no hacer.
 | `2026-11-cereza-sulfitada-que-es-usos-especificacion` | `dos-cerezas-fondo-blanco.jpg` | Pexels #109274 | Dos cerezas rojas con pedúnculo sobre fondo blanco |
 | `2026-11-calibre-ciruela-deshidratada-como-cotizar` | `ciruelas-partidas-bandeja.jpg` | Pexels #6844493 | Ciruelas frescas partidas por la mitad en una bandeja de cerámica |
 | `2026-11-calibre-ciruela-deshidratada-como-cotizar` | `prunes-close.jpg` (interior) | banco libre (ver sección "Imágenes libres") | Primer plano de ciruelas deshidratadas a granel |
+| `2026-12-cereza-2026-27-recorte-estimacion-cereza-procesada` | `cerezo-ramas-con-fruta-huerto.jpg` | Pexels #34378759 | Ramas de cerezo cargadas de fruta roja sobre un prado verde, a contraluz |
+| `2026-12-cereza-2026-27-recorte-estimacion-cereza-procesada` | `cosecha-cereza-a-mano.jpg` | Pexels #38534532 | Trabajadora cosechando cerezas a mano en un huerto (foto interior) |
